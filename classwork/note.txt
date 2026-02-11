@@ -1,0 +1,52 @@
+How does a web work ; To a developer, A web is a combination of two main branches which are...
+Frontend & Backend 
+the FRONTEND it serves as the UI or HMI (in some cases), it is designed by many languages but mainly with html, css & javascripts but for a
+and fullstack web developer html,css & javascripts are used to create and design the front end and of course there 
+are some other languages that can be used e.g "python, php , c++ c...." it is the part that sends info thats being inputed to the backend... 
+its the part that attracts the user, makes the user be able to interact with the backend unknowingly. 
+the BACKEND consist of two main parts also the "server" and the "database" after the data has been typed or sent, 
+the server collects it and check if its okay before sending to the database if its okay or not the database sends back a response to the server (express)
+then to the UI the databse holds all the necesary info and is actually the one controlling the web so it holds all the data been sent and some database that are used are MONGODB,PROSGRESQL, MYSQL..... 
+the BACKEND is more logical and actually the engine room (bts) and prevents the website from crashing while the front end is more or less used to beautify and attract the users 
+
+
+
+SEMANTICS RESEARCH;
+Semantics elements clearly describes its meaning to both the browser and the developer. 
+examples of non Semantics; div, span... tells nothing about its content 
+semantics elements are img, table, image, article, section, <article>
+<aside><details><figcaption><figure><footer><header><main><mark><nav><section><summary> <time>
+Semantic HTML is the use of HTML elements to convey the meaning and structure of a web page, 
+rather than just its presentation. 
+It provides a clear structure to a web page, making it easier for search engines and screen 
+readers to understand the content.
+The benefits of semantic HTML include improved accessibility, SEO, easier maintenance, 
+and a better user experience. 
+Semantic HTML elements include header, navigation, main content, aside, and footer elements. 
+Best practices for using semantic HTML include using meaningful element names, 
+using elements consistently, avoiding presentational elements, and using ARIA attributes.
+
+ARIA stands for Accessible Rich Internet Applications. 
+It's a set of attributes that you can add to HTML elements to provide 
+additional accessibility information to screen readers and other assistive technologies.
+
+ARIA attributes help make dynamic web content and interactive elements more accessible
+to people with disabilities, such as:
+
+- Screen reader users
+- Keyboard-only users
+- Users with low vision
+- Users with cognitive disabilities
+
+Some common ARIA attributes include:
+
+- aria-label: provides a text description of an element
+- aria-describedby: provides a description of an element
+- aria-hidden: indicates whether an element is hidden or visible
+- aria-role: specifies the role of an element (e.g., button, check)
+
+
+
+
+
+create an absolute element whose parent is absolutely position to another relatively element top 100px left 200px 

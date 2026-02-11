@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.staticcy{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    color: black;
+    position: static;
+}
+
+.relativee{
+    background-color: rgb(255, 153, 0);
+    width: 100px;
+    height: 100px;
+    color: white;
+    position: relative;
+    left: 100px;
+    /* top: 10px; */
+}
+
+
+
+.parent{
+    background-color: rgb(136, 255, 0);
+    color: rgb(117, 16, 16);
+    width: 300px;
+    height: 300px;
+    /* top: 50px; */
+    /* color: white; */
+    /* position: relative; */
+}
+
+.part{
+    background-color: orangered;
+    color: rgb(79, 12, 141);
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+.absolutee{
+    background-color: rgb(0, 110, 255);
+    width: 100px;
+    height: 100px;
+    color: black;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+}
+
+
+.fixeed{
+    background-color: rgb(255, 0, 43);
+    width: 100px;
+    height: 100px;
+    color: white;
+    position: fixed;
+    right: 30px;
+    top: 300px;
+}
+
+.stickyy{
+    background-color: rgba(255, 0, 212, 0.822);
+    width: 100px;
+    height: 100px;
+    color: white;
+    position: sticky;
+    /* right: 20px; */
+    top: 0;
+}
+
+.loree{
+    color: cornflowerblue;
+    background-color: khaki;
+}
+
+body{
+    height: 1000vh;
+    /* z-index: 50;
+    justify-content: space-evenly; */
+}
+
+
+
+.par{
+    background-color: rgb(49, 82, 11);
+    color: rgb(117, 16, 16);
+    width: 450px;
+    height: 500px;
+    top: 100px;
+    left: 200px;
+    /* color: white; */
+    position: relative;
+}
+
+.parr{
+    background-color: rgb(170, 101, 78);
+    color: rgb(79, 12, 141);
+    width: 200px;
+    height: 200px;
+    top: 100px;
+    left: 200px;
+    position: absolute;
+}
+
+.absolutely{
+    background-color: rgb(215, 219, 224);
+    width: 120px;
+    height: 100px;
+    color: black;
+    position: absolute;
+    bottom: 0;
+    /* left: 150px;
+    top: 100px; */
+}

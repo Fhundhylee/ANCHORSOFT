@@ -1,0 +1,1 @@
+media querry classwork:::: build a simple dashboard page that uses css grid for the main page layout and flexbox for the alignment of the side 

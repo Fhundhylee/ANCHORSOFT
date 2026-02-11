@@ -1,0 +1,410 @@
+fieldset{
+    border: none !important;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+legend{
+    display: none;
+    left: 0;width:100%;
+}
+
+.container1{
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: blue;
+    border-radius: 12px;
+    border: 2px solid ;
+    display: block;
+}
+
+label{
+    display: block;
+    width: 100%; 
+    margin: 5px;
+    padding: 15px;
+    /* justify-items: center; */
+    /* border: 2px solid;
+    border-radius: 20px; */
+
+}
+.btn-submit {
+    border: 2px solid;
+    border-radius: 10px;
+    box-shadow: 20px;
+    background-color: cornflowerblue;
+    display: block;
+    width: 100%;
+    margin: 5px;
+    padding: 20px;
+}
+
+.container2{
+max-width: 400px;
+margin: 40px auto;
+padding: 40px;
+background-color: palevioletred;
+border: solid 5px forestgreen;
+border-radius: 20px;
+display: block;
+}
+.btn-submit2 {
+    border: 2px solid;
+    border-radius: 10px;
+    box-shadow: 20px;
+    background-color: rosybrown;
+    display: block;
+    width: 100%;
+    margin: 5px;
+    padding: 20px;
+}
+
+.container3{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit3{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container4{
+    max-width: 500px;
+    background-color: rgba(222, 184, 135, 0.404);
+    border: solid 7px rgba(0, 0, 255, 0.185);
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit4{
+    width: 100%;
+    background-color: rgba(212, 0, 255, 0.171);
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container5{
+    max-width: 500px;
+    background-color: rgb(131, 128, 124);
+    border: solid 7px rgba(149, 0, 255, 255);
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit5{
+    width: 100%;
+    background-color: rgb(140, 0, 255);
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+.contain6{
+    max-width: 500px;
+    background-color: crimson;
+    border: solid 7px rgb(000, 112, 112),;
+    /* opacity: 0.5; */
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit6{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container7{
+    max-width: 500px;
+    /* background-color: burlywood; */
+    border: solid 7px blue;
+    border-radius: 25px ;
+    /* margin: 40px auto; */
+    /* padding: 50px; */
+    display: block;
+    background-image: url('images/images (1).jpeg');
+    /* opacity: 0.7; */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    font-weight: 300px;
+    font-style: bolder blue italic;
+}
+.btn-submit7{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container8{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit8{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container9{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit9{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container10{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit10{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container11{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit11{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container12{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit12{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container13{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit13{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container14{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit14{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container15{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit15{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container16{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit16{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container17{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit17{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container18{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit18{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container19{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit19{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}
+
+.container20{
+    max-width: 500px;
+    background-color: burlywood;
+    border: solid 7px blue;
+    border-radius: 25px ;
+    margin: 40px auto;
+    padding: 50px;
+    display: block;
+}
+.btn-submit20{
+    width: 100%;
+    background-color: blue;
+    border: 5px solid;
+    border-radius: 15px;
+    display: block;
+    margin: 7px;
+    padding: 25px;
+}

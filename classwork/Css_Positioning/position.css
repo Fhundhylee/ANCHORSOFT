@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.staticc{
+     width: 80px;
+    height: 80px;
+    background-color: blue;
+    color: white;
+    position: static;
+}
+.relativee{
+    width: 80px;
+    height: 80px;
+    background-color: red;
+    color: white;
+    position: relative;
+    /* right: 20px;
+    top: 200px; */
+}
+.absolutee{
+     width: 80px;
+    height: 80px;
+    background-color: yellow;
+    color: white;
+    /* position: absolute;
+    right: 20px;
+    top: 200px; */
+}
+.fixedd{
+     width: 80px;
+    height: 80px;
+    background-color: gray;
+    color: white;
+    position: fixed;
+    /* right: 20px;
+    top: 200px; */
+}
+.stick{
+    width: 80px;
+    height: 80px;
+    background-color: burlywood;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    justify-content: center;
+    /* top: 10px;
+    left: 30px; */
+}
+
+.loremu{
+    color: black;
+    background-color: chocolate;
+}
+
+body{
+    height: 1000vh;
+    z-index: 50;
+    justify-content: space-evenly;
+}

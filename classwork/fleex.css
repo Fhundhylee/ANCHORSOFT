@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    border:border-box ;
+}
+
+body{
+    height: 1000vh;
+}
+
+.overall{
+    max-height: 500vh;
+    display: flex;
+    padding: 5%;
+    position: relative;
+}
+
+.stl{
+    display: flex;
+    border: border-box;
+    /* box-shadow: 0 5px 8px; */
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    height:40px ;
+    background-color: blue;
+    position: sticky;
+    top: 0;
+}
+
+.stuffs{
+    display: flex;
+    border: border-box;
+    /* box-shadow: 0 5px 8px; */
+    gap: 16px;
+    align-items: center;
+    /* border: 1px solid #ccc; */
+}
+
+.cont4{
+    /* background-color: crimson; */
+     display: flex;
+    border: border-box;
+    /* box-shadow: 0 5px 8px; */
+    align-items: center;
+    gap: 1rem;
+}
+
+.another{
+     display: flex;
+     padding: 10px;
+     background-color: green;
+     border: 1px solid ;
+     justify-content: space-between;
+}
+
+.eko{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1rem;
+    /* border: 1px solid; */
+}
+.home{
+     display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: end;
+    gap: 1rem;
+}
+
+p{
+    border: 1px solid rgba(0, 0, 0, 0.37);
+}
+

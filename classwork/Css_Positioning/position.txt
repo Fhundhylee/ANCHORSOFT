@@ -1,0 +1,19 @@
+types of positioning are... you have to call them out also 
+1. static, cant be moved anywhere just stagnant 
+2.relative , almost same as static but can change the sides positioning and once its relative,
+it moves out of the document flow but its original space is still present and wont be filled by another
+if i say left  it moves to the left 
+3.absolute , just like relative but once it moves, it moves out of the document flow completely... 
+absolutely leaving other documents to take its space...
+ it needs a parent also a combination of other positions except static so it can calculate within it and not outside
+the other documents will forget it ever existed in that space 
+4.fixed , mixed of relative and absolute but it moves with the document flow while others dont 
+sticky , its a hybrid of relative and fixed 
+so it stays at the top even when the others move so it needs a long body for it to move
+unlike relative the others move away from the posiion mentioned 
+
+
+
+create an absolute element 50px top 40px left of its third generation parent
+create a div that has a very large text then create an absolute element that will cover the div but sees thru the absolute element
+create three sticky element that has their parent 

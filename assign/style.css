@@ -1,0 +1,172 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    background-image: url('images/Premier-League-Logo-history.jpg');
+    background-size: 100% auto;
+    background-position: center;
+    
+}
+
+table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+th, td {
+        border: 2px solid #ddd;
+        padding: 8px;
+        text-align: center;
+        color: black;
+        
+        font-size: 18px;
+    }
+    .Arsenal-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Manchester-City-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Chelsea-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Aston-Villa-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Brighton-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Sunderland-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Manchester-United-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Liverpool-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Crystal-Palace-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Brentford-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Bournemouth-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Tottenham-Hotspur-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Newcastle-United-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Everton-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Fulham-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Nottingham-Forest-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .West-Ham-United-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Leeds-United-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;
+    }
+    .Burnley-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;  
+    }
+    .Wolverhampton-Wanderers-FC-logo, img {
+        
+        padding: 1px;
+        text-align: center;
+        width: 40px;
+        height: 40px;  
+    }
+    
+    
+
+    th {
+        background-color: purple;
+        color: white;
+    }
+
