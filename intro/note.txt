@@ -1,1 +1,3 @@
-media querry classwork:::: build a simple dashboard page that uses css grid for the main page layout and flexbox for the alignment of the side 
+media query classwork:::: build a simple dashboard page that uses css grid for the main page layout and flex box for the alignment of the side 
+cdnjs.com defer=false for javascript of u don't put it down cdn=content delivery method 
+swiper js for slide 
