@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.footerLinks {
+ p {
+    @apply transition-all ease-in-out duration-500 hover:scale-125 cursor-pointer hover:underline
+ }
+}
+
+.footerSocials {
+    span {
+        @apply transition-all ease-in-out duration-500 hover:scale-150 cursor-pointer 
+    }
+}
+
+.section3 {
+    img {
+        @apply transition-all ease-in-out duration-700 hover:cursor-pointer hover:scale-105
+    }
+}
